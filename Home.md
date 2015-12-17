@@ -6,7 +6,7 @@ $ git clone https://github.com/HidayatRohman/OnlineLibrary.git
 ~~~
 Ketiga, kita akan nge-link repo local kita dengan repo master (milik Django Dev ID). Fungsi nya adalah untuk nge-pull/menarik jika ada update pada repo master. Ketik command berikut :
 ~~~
-$ git remote add upstream https://github.com/HidayatRohman-developer-indonesia/OnlineLibrary.git
+$ git remote add upstream https://github.com/HidayatRohman/OnlineLibrary.git
 ~~~
 ~~~
 $ git fetch update
